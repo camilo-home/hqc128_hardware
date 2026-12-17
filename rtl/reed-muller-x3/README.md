@@ -4,7 +4,7 @@ Esta carpeta contiene el codificador y decodificador de códigos de **Reed-Mulle
 
 | Módulo | Archivo | Tipo / Arquitectura | Latencia | Origen |
 | :--- | :--- | :--- | :--- | :--- |
-| **`rm_encoder`** | `RMEncoder.vhd` | Combinacional (`Structural`) | 0 ciclos | Adaptado de `piliguori/Reed-Muller-Decoder` (GPL-3.0) |
+| **`rm_encoder`** | `rm_encoder.vhd` | Combinacional (`Structural`) | 0 ciclos | Adaptado de `piliguori/Reed-Muller-Decoder` (GPL-3.0) |
 | **`rm_decoder`** | `rm_decoder.vhd` | Pipeline FHT + `valid`/`ready` (`Rtl`) | $2m + 2$ ciclos (16 para $m = 7$) | Diseño propio (GPL-3.0) |
 
 - **Dependencias:** Solo librerías estándar (`ieee.std_logic_1164`, `ieee.numeric_std`).
