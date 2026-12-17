@@ -21,10 +21,10 @@ Componentes de terceros incluidos y modificados
 
 2. Reed-Muller-Decoder (encoder Reed-Muller)
    Origen: https://github.com/piliguori/Reed-Muller-Decoder
-   Autor original: piliguori
-   Licencia original: GPL-3.0 (ver licenses/GPL-3.0_Reed-Muller.txt)
-   Modificaciones: Modulo encoder modificado e integrado en la
-   arquitectura HQC-128 en VHDL-2008.
+   Autores originales: Salvatore Barone, Alfonso Di Martino y Pietro Liguori (2017)
+   Licencia original: GPL-3.0-or-later (ver licenses/GPL-3.0_Reed-Muller.txt)
+   Modificaciones: Se tomó el módulo RMEncoder.vhd, el cual fue modificado e
+   integrado en la arquitectura HQC-128 en VHDL-2008.
 
 ======================================================================
 Vectores de prueba y referencias algorítmicas
