@@ -1,3 +1,11 @@
+-- Copyright (C) 2026 Camilo Home Buriticá
+-- SPDX-License-Identifier: GPL-3.0-or-later
+--
+-- This program is free software: you can redistribute it and/or modify
+-- it under the terms of the GNU General Public License as published by
+-- the Free Software Foundation, either version 3 of the License, or
+-- (at your option) any later version.
+
 -- tb_rm_decoder.vhd : RMDecoder con la codeword RS del KAT0 ya codificada (RM(1,7) x3), sin y con errores.
 --
 -- KAT0 segun tu script (PRNG global = SHAKE256(00 01 .. 2F || 00), count 0):
